@@ -179,23 +179,23 @@ get_header();
             <?php endforeach; ?>
         <?php else : ?>
             <div class="links-empty">
-                <p><?php _e('还没有添加导航站点。', 'text-domain'); ?></p>
-                <p><?php _e('请先启用链接功能（Link Manager 类插件），再添加链接分类与链接项目。', 'text-domain'); ?></p>
+                <p><?php _e('还没有添加导航站点。', 'yayu-slim'); ?></p>
+                <p><?php _e('请先启用链接功能（Link Manager 类插件），再添加链接分类与链接项目。', 'yayu-slim'); ?></p>
             </div>
         <?php endif; ?>
     </div>
 
     <!-- ====== 申请收录 ====== -->
     <section class="links-apply">
-        <h2><?php _e('申请收录', 'text-domain'); ?></h2>
-        <p><?php _e('如果你有好的网站想要收录到导航中，可以在下方留言，我会统一审核添加。', 'text-domain'); ?></p>
+        <h2><?php _e('申请收录', 'yayu-slim'); ?></h2>
+        <p><?php _e('如果你有好的网站想要收录到导航中，可以在下方留言，我会统一审核添加。', 'yayu-slim'); ?></p>
 
-        <h3><?php _e('申请格式', 'text-domain'); ?></h3>
+        <h3><?php _e('申请格式', 'yayu-slim'); ?></h3>
         <ul class="site-link-meta">
-            <li><strong><?php _e('站点名称：', 'text-domain'); ?></strong>你的网站名称</li>
-            <li><strong><?php _e('站点地址：', 'text-domain'); ?></strong>https://example.com</li>
-            <li><strong><?php _e('站点描述：', 'text-domain'); ?></strong>一句话介绍你的网站</li>
-            <li><strong><?php _e('分类：', 'text-domain'); ?></strong>博客 / 技术 / 资源 / 其他</li>
+            <li><strong><?php _e('站点名称：', 'yayu-slim'); ?></strong>你的网站名称</li>
+            <li><strong><?php _e('站点地址：', 'yayu-slim'); ?></strong>https://example.com</li>
+            <li><strong><?php _e('站点描述：', 'yayu-slim'); ?></strong>一句话介绍你的网站</li>
+            <li><strong><?php _e('分类：', 'yayu-slim'); ?></strong>博客 / 技术 / 资源 / 其他</li>
         </ul>
     </section>
 
