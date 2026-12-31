@@ -7,8 +7,13 @@
   <link rel="icon" href="<?php echo esc_url(get_template_directory_uri()); ?>/assets/img/icon-book-light-32.png" type="image/png" sizes="32x32" media="(prefers-color-scheme: light)">
   <link rel="icon" href="<?php echo esc_url(get_template_directory_uri()); ?>/assets/img/icon-book-dark-32.png" type="image/png" sizes="32x32" media="(prefers-color-scheme: dark)">
   <link rel="apple-touch-icon" href="<?php echo esc_url(get_template_directory_uri()); ?>/assets/img/apple-touch-icon.png">
-  <link rel="preconnect" href="https://cdnn.sdsml.top" crossorigin>
-  <link rel="dns-prefetch" href="//cdnn.sdsml.top">
+  <?php
+  // 预连接域名由站点通过 yayu_slim_preconnect 过滤器注入，主题本身不绑定任何域名
+  foreach ((array) apply_filters('yayu_slim_preconnect', array()) as $origin) {
+    printf('<link rel="preconnect" href="%s" crossorigin>\n', esc_url($origin));
+    printf('<link rel="dns-prefetch" href="%s">\n', esc_url($origin));
+  }
+  ?>
   <link rel="icon" href="/favicon.ico" sizes="any">
   <meta name="theme-color" content="#faf8f1" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#14130f" media="(prefers-color-scheme: dark)">
