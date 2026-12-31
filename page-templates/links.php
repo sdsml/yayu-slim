@@ -84,24 +84,24 @@ get_header();
 
         <?php else : ?>
             <div class="links-empty">
-                <p><?php _e('还没有添加友情链接。', 'text-domain'); ?></p>
-                <p><?php _e('请先启用友情链接功能（Link Manager 类插件），再添加链接分类与链接项目。', 'text-domain'); ?></p>
+                <p><?php _e('还没有添加友情链接。', 'yayu-slim'); ?></p>
+                <p><?php _e('请先启用友情链接功能（Link Manager 类插件），再添加链接分类与链接项目。', 'yayu-slim'); ?></p>
             </div>
         <?php endif; ?>
     </div>
 
     <!-- 友链申请说明 -->
     <section class="links-apply">
-        <h2><?php _e('申请友链', 'text-domain'); ?></h2>
-        <p><?php _e('很高兴和非常多的朋友们交流，如果你也想加入友链，可以在下方留言，我会统一添加。', 'text-domain'); ?></p>
+        <h2><?php _e('申请友链', 'yayu-slim'); ?></h2>
+        <p><?php _e('很高兴和非常多的朋友们交流，如果你也想加入友链，可以在下方留言，我会统一添加。', 'yayu-slim'); ?></p>
 
-        <h3><?php _e('本站信息', 'text-domain'); ?></h3>
+        <h3><?php _e('本站信息', 'yayu-slim'); ?></h3>
         <ul class="site-link-meta">
-            <li><strong><?php _e('昵称：', 'text-domain'); ?></strong>思迈时光</li>
-            <li><strong><?php _e('网站地址：', 'text-domain'); ?></strong><a href="https://blog.sdsml.top" target="_blank" rel="noopener noreferrer">https://blog.sdsml.top</a></li>
-            <li><strong><?php _e('头像图片 URL：', 'text-domain'); ?></strong><a href="https://cdn.sdsml.top/2026/01/22/69719301af086.jpg" target="_blank" rel="noopener noreferrer">https://cdn.sdsml.top/2026/01/22/69719301af086.jpg</a></li>
-            <li><strong><?php _e('RSS 地址：', 'text-domain'); ?></strong><a href="https://blog.sdsml.top/feed/" target="_blank" rel="noopener noreferrer">https://blog.sdsml.top/feed/</a></li>
-            <li><strong><?php _e('描述：', 'text-domain'); ?></strong><?php _e('于思考中前行，于时光里生长', 'text-domain'); ?></li>
+            <li><strong><?php _e('昵称：', 'yayu-slim'); ?></strong>思迈时光</li>
+            <li><strong><?php _e('网站地址：', 'yayu-slim'); ?></strong><a href="https://blog.sdsml.top" target="_blank" rel="noopener noreferrer">https://blog.sdsml.top</a></li>
+            <li><strong><?php _e('头像图片 URL：', 'yayu-slim'); ?></strong><a href="https://cdn.sdsml.top/2026/01/22/69719301af086.jpg" target="_blank" rel="noopener noreferrer">https://cdn.sdsml.top/2026/01/22/69719301af086.jpg</a></li>
+            <li><strong><?php _e('RSS 地址：', 'yayu-slim'); ?></strong><a href="https://blog.sdsml.top/feed/" target="_blank" rel="noopener noreferrer">https://blog.sdsml.top/feed/</a></li>
+            <li><strong><?php _e('描述：', 'yayu-slim'); ?></strong><?php _e('于思考中前行，于时光里生长', 'yayu-slim'); ?></li>
         </ul>
     </section>
 
