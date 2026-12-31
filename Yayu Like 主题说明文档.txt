@@ -1,0 +1,98 @@
+=== Yayu Like ===
+Contributors: yourname
+Tags: blog, one-column, custom-logo, custom-menu, featured-images, threaded-comments, translation-ready
+Requires at least: 6.0
+Tested up to: 6.6
+Requires PHP: 7.4
+Stable tag: 1.1.0
+License: GPL-2.0-or-later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+
+A clean Chinese-style WordPress blog theme with archives, links page, navigation page, message board, and footer badge manager.
+
+== Description ==
+
+Yayu Like 是一个简洁、面向中文写作场景的 WordPress 主题，适合个人博客与内容站点。
+
+主要特点：
+
+* 简洁清爽的博客排版
+* 首页引言（自定义器可配置）
+* 单篇阅读时长估算
+* 归档页（按年月）
+* 站点导航页（分组链接）
+* 友情链接页（支持留言申请）
+* 留言板页（评论区优化）
+* 深浅色切换（本地持久化）
+* 页脚备案与徽章管理（后台可拖拽排序）
+
+注意：
+导航页和友情链接页依赖 WordPress Link Manager 数据（`link_category` / `get_bookmarks()`）。
+如后台没有“链接”管理，请安装 Link Manager 类插件。
+
+== Installation ==
+
+1. 将主题文件夹上传到 `/wp-content/themes/yayu-like/`
+2. 进入 WordPress 后台 -> 外观 -> 主题，启用 **Yayu Like**
+3. 在 外观 -> 菜单 中分配导航位置：
+   * Primary Menu（主导航）
+   * Mobile Menu（移动菜单）
+4. （可选）在 外观 -> 自定义 中配置首页引言与页脚信息
+5. （可选）在后台左侧 **Yayu Like 设置** 中配置页脚徽章
+
+== Frequently Asked Questions ==
+
+= 为什么导航页或友链页为空？ =
+
+这两个模板读取的是 Link Manager 数据。请先：
+1) 安装/启用 Link Manager 类插件  
+2) 添加链接分类与链接项
+
+= 如何创建归档页、导航页、友链页、留言板？ =
+
+新建页面后，在页面属性（模板）中选择：
+* 文章归档（按年月）
+* 站点导航（分组链接）
+* 友情链接
+* 留言板
+
+= 深色模式设置会保存吗？ =
+
+会。主题使用 localStorage 保存用户上次选择。
+
+= 为什么修改样式后前台不更新？ =
+
+主题已使用 filemtime 作为资源版本号。若仍未更新，请清理：
+* 缓存插件
+* CDN缓存
+* 浏览器缓存
+
+== Screenshots ==
+
+1. Home page with clean post list
+2. Single post view
+3. Links page
+4. Footer badges manager in admin
+
+== Changelog ==
+
+= 1.1.0 =
+* Improve: asset versioning via filemtime for better cache busting
+* Improve: mobile drawer accessibility (aria-expanded, ESC close)
+* Improve: archives template changed to grouped single-query approach
+* Improve: footer styles/scripts moved from inline to assets
+* Fix: links template semantic HTML issues
+* Add: 404.php template
+
+= 1.0.3 =
+* Initial public version
+
+== Upgrade Notice ==
+
+= 1.1.0 =
+Recommended update. Includes accessibility and maintainability improvements, plus archive performance optimization.
+
+== License ==
+
+Yayu Like is licensed under the GPL-2.0-or-later.
+See: https://www.gnu.org/licenses/gpl-2.0.html
