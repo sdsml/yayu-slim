@@ -10,8 +10,8 @@
   <?php
   // 预连接域名由站点通过 yayu_slim_preconnect 过滤器注入，主题本身不绑定任何域名
   foreach ((array) apply_filters('yayu_slim_preconnect', array()) as $origin) {
-    printf('<link rel="preconnect" href="%s" crossorigin>\n', esc_url($origin));
-    printf('<link rel="dns-prefetch" href="%s">\n', esc_url($origin));
+    printf('<link rel="preconnect" href="%s" crossorigin>', esc_url($origin));
+    printf('<link rel="dns-prefetch" href="%s">', esc_url($origin));
   }
   ?>
   <link rel="icon" href="/favicon.ico" sizes="any">
